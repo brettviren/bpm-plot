@@ -1,0 +1,10 @@
+#+title: bpm-plot
+
+Plot beats per minute of audio.
+
+#+begin_example
+uv tool install git+https://github.com/brettviren/bpm-plot
+
+bpm-plot bpm -s 10 -b 1010 -o plot.png music/Daft\ Punk/Discovery/04\ Harder,\ Better,\ Faster,\ Stronger.flac
+
+#+end_example
